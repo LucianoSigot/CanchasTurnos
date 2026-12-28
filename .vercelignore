@@ -1,0 +1,12 @@
+# nunca subir secretos, bases locales ni dependencias (Vercel las instala)
+backend/.env
+backend/pgdata
+backend/*.db
+backend/*.db-*
+backend/*.log
+**/node_modules
+frontend/dist
+frontend/tests
+backend/tests
+*.log
+backend/.env.produccion

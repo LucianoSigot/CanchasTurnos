@@ -1,0 +1,12 @@
+# nunca subir secretos, bases locales ni dependencias (Vercel las instala)
+backend/.env
+backend/pgdata
+backend/*.db
+backend/*.db-*
+backend/*.log
+**/node_modules
+frontend/dist
+# datos del club/legales/links de MP: van en las variables de Vercel, no en el repo
+frontend/.env
+*.log
+backend/.env.produccion
